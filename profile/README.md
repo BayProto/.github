@@ -20,6 +20,12 @@ Every interactive tool we host runs 100% client-side in your browser — no acco
 
 Pull requests adding new datasheet-verified commercial devices, PoE splitters, or edge-case tests are welcome.
 
+### Open Hardware Datasets (CC-BY-4.0)
+
+| Dataset | License | Repository | Contents |
+| --- | --- | --- | --- |
+| **EIA-310 Compact Device Dimensions Dataset** | `CC-BY-4.0` | [BayProto/eia-310-rack-dimensions](https://github.com/BayProto/eia-310-rack-dimensions) | **45 datasheet-verified devices** and **16 rack presets** in JSON, CSV, and JSON Schema with `CITATION.cff` (`W × D × H` mm/in, PSU flags, idle/max wattage, `1U`/`2U` and `10"` fit flags), powering [bayproto.com/tools/rack-fit-calculator](https://bayproto.com/tools/rack-fit-calculator) |
+
 ---
 
 ## Materials, Tolerances & Boundaries
